@@ -1,0 +1,23 @@
+# node_modules
+node_modules/
+
+# build
+dist/
+build/
+
+# log
+*.log
+
+# env
+.env
+.env.local
+
+# VS Code
+.vscode/
+
+# IntelliJ
+.idea/
+
+_pycache__
+
+.env

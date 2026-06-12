@@ -1,0 +1,12 @@
+{
+  "name": "Discord Music Bot",
+  "version": "1.0.2",
+  "slug": "discordbot",
+  "description": "Discord music bot",
+  "startup": "services",
+  "boot": "auto",
+  "host_network": true,
+  "arch": ["aarch64", "amd64", "armv7"],
+  "init": false,
+  "map": ["addon_config:rw", "data:rw"]
+}
